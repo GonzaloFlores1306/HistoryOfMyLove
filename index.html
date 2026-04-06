@@ -1,0 +1,345 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Amor de mi vida</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Poppins:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>❤️</text></svg>"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="cursor-heart"></div>
+
+    <audio id="bg-music" loop>
+      <source src="audio.mp3" type="audio/mpeg" />
+      Tu navegador no soporta el elemento de audio.
+    </audio>
+
+    <button id="music-toggle" class="music-btn" aria-label="Reproducir música">
+      <i class="fas fa-play"></i>
+    </button>
+
+    <div id="particles-container"></div>
+
+    <section id="hero" class="hero-section">
+      <div class="hero-content" data-aos="zoom-in" data-aos-duration="1500">
+        <h1>
+          Nuestra historia juntos... <br /><span>y recién está empezando</span>
+        </h1>
+        <p class="subtitle">Para ti mi hermosa</p>
+        <a href="#timeline" class="btn-primary">Mira mira</a>
+      </div>
+    </section>
+
+    <section id="counter-section" class="counter-section">
+      <div class="glass-card" data-aos="fade-up">
+        <h2>Llevamos</h2>
+        <div class="counter-display">
+          <span id="days-count">0</span>
+          <span class="days-label">días mágicos</span>
+        </div>
+        <p>Desde aquel 13 de junio...</p>
+      </div>
+    </section>
+
+    <section id="timeline" class="timeline-section">
+      <h2 data-aos="fade-up">Nuestra Historia</h2>
+      <div class="timeline-container">
+        <div class="timeline-item left" data-aos="fade-right">
+          <div class="timeline-content glass-card">
+            <h3>El comienzo</h3>
+            <p>
+              El día en el cual mi vida cambió para mejor. Esta imagen fue un
+              día antes pero acá obtuve a mi compañera de vida
+            </p>
+            <div class="img-placeholder">
+              <img src="./img/img1.jpeg" alt="" />
+            </div>
+          </div>
+        </div>
+        <div class="timeline-item right" data-aos="fade-left">
+          <div class="timeline-content glass-card">
+            <h3>Nuestra primera salida</h3>
+            <p>
+              Disfruté cada momento ese día, hasta lo que no me gustaba solo
+              porque estaba contigo. Me encantó poder darte un recuerdo de ese
+              día
+            </p>
+            <div class="img-placeholder">
+              <img src="./img/img2.jpeg" alt="" />
+            </div>
+            <div class="img-placeholder">
+              <img src="./img/img3.jpeg" alt="" />
+            </div>
+          </div>
+        </div>
+        <div class="timeline-item left" data-aos="fade-right">
+          <div class="timeline-content glass-card">
+            <h3>Cuando te premiaron</h3>
+            <p>
+              Me sentí tan orgulloso de ti ese día, no solo por el premio sino
+              por la persona tan increíble que eres. Psdt: Buen outfit, la
+              próxima en un cuarto solos, muchas gracias
+            </p>
+            <div class="img-placeholder">
+              <img src="./img/img4.jpeg" alt="" />
+            </div>
+            <div class="img-placeholder">
+              <img src="./img/img5.jpeg" alt="" />
+            </div>
+          </div>
+        </div>
+        <div class="timeline-item right" data-aos="fade-left">
+          <div class="timeline-content glass-card">
+            <h3>Tomadera con los chinchosos</h3>
+            <p>
+              Lo admito, me gusto ser manoseado por mi novia ese día. Fue muy
+              divertido pasar tiempo con los chicos y contigo. Pero sigo
+              esperando esa polera negra que me gustaba mucho
+            </p>
+            <div class="img-placeholder">
+              <img src="./img/img6.jpeg" alt="" />
+            </div>
+          </div>
+        </div>
+        <div class="timeline-item left" data-aos="fade-right">
+          <div class="timeline-content glass-card">
+            <h3>Sesión de fototas</h3>
+            <p>
+              Este día sinceramente no sé por qué, pero sentí que fue muy
+              especial. Fuimos a recoger a tu hermano y empezamos a tontear y la
+              pasé increpible
+            </p>
+            <div class="img-placeholder">
+              <img src="./img/img7.jpeg" alt="" />
+            </div>
+          </div>
+        </div>
+        <div class="timeline-item right" data-aos="fade-left">
+          <div class="timeline-content glass-card">
+            <h3>Cuando conociste a mi madre</h3>
+            <p>
+              Me acuerdo que estabas muy nerviosa e intenté calmarte. Para mí
+              fue muy importante que conocieras a mi madre. Ese día se
+              conocieron las dos personas más importantes de mi vida
+            </p>
+            <div class="img-placeholder">
+              <img src="./img/img8.jpeg" alt="" />
+            </div>
+          </div>
+        </div>
+        <div class="timeline-item left" data-aos="fade-right">
+          <div class="timeline-content glass-card">
+            <h3>Floress</h3>
+            <p>
+              Me acuerdo que me morí para hacer ese regalo, pero cuando ví tu
+              sonrisa y la ilusión que te hizo, valió completamente la pena
+            </p>
+            <div class="img-placeholder">
+              <img src="./img/img9.jpeg" alt="" />
+            </div>
+          </div>
+        </div>
+        <div class="timeline-item right" data-aos="fade-left">
+          <div class="timeline-content glass-card">
+            <h3>Dragonsitos</h3>
+            <p>
+              Me gustó que me dieras a conocer esta película y valoré muchísimo
+              el regalo que me diste ese día. También chelsea pudo conocer a mi
+              dragonsote. En realidad son dos días diferentes pero los pongo en
+              uno solo ya que para mí es más una simbología de nuestra unión y
+              amor
+            </p>
+            <div class="img-placeholder">
+              <img src="./img/img10.jpeg" alt="" />
+            </div>
+            <div class="img-placeholder">
+              <img src="./img/img11.jpeg" alt="" />
+            </div>
+          </div>
+        </div>
+        <div class="timeline-item left" data-aos="fade-right">
+          <div class="timeline-content glass-card">
+            <h3>La penitencia</h3>
+            <p>
+              Nada más que decir, solo dejarte de recuerdo que cada noviembre
+              nos tocará sufrir un ratito
+            </p>
+            <div class="img-placeholder">
+              <img src="./img/img12.jpeg" alt="" />
+            </div>
+            <div class="img-placeholder">
+              <img src="./img/img13.jpeg" alt="" />
+            </div>
+          </div>
+        </div>
+        <div class="timeline-item right" data-aos="fade-left">
+          <div class="timeline-content glass-card">
+            <h3>Durmiendo</h3>
+            <p>
+              Me acuerdo salí tempranote de la universidad y fuí a verte, y me
+              encontré a una dormilona hermosa, entonces me puse al día
+            </p>
+            <div class="img-placeholder">
+              <img src="./img/img14.jpeg" alt="" />
+            </div>
+          </div>
+        </div>
+        <div class="timeline-item left" data-aos="fade-right">
+          <div class="timeline-content glass-card">
+            <h3>De mis outfits favoritos</h3>
+            <p>
+              Fuimos al cine y estuve más concentrado en no hacer cosas
+              indecentes contigo que en la película
+            </p>
+            <div class="img-placeholder">
+              <img src="./img/img15.jpeg" alt="" />
+            </div>
+            <div class="img-placeholder">
+              <img src="./img/img16.jpeg" alt="" />
+            </div>
+          </div>
+        </div>
+        <div class="timeline-item right" data-aos="fade-left">
+          <div class="timeline-content glass-card">
+            <h3>Nuestro primer San Valentín</h3>
+            <p>
+              Menos mal te gustó la comida y el lugar ese día, estaba tan
+              nervioso de que no te gustara. Pero todo salió bien y lo pasamos
+              increíble
+            </p>
+            <div class="img-placeholder">
+              <img src="./img/img17.jpeg" alt="" />
+            </div>
+          </div>
+        </div>
+        <div class="timeline-item left" data-aos="fade-right">
+          <div class="timeline-content glass-card">
+            <h3>Nuestro primer picnic</h3>
+            <p>
+              Fácilmente de lo mejor del año, super divertido pero la próma iré
+              sin comer mejor
+            </p>
+            <div class="img-placeholder">
+              <img src="./img/img18.jpeg" alt="" />
+            </div>
+            <div class="img-placeholder">
+              <img src="./img/img19.jpeg" alt="" />
+            </div>
+          </div>
+        </div>
+        <div class="timeline-item right" data-aos="fade-left">
+          <div class="timeline-content glass-card">
+            <h3>Sufriendo en clases</h3>
+            <p>
+              Esto ya es la actualidad, ya nos falta poco, a saber cuándo
+              compartiremos nuevamente clases juntos, pero mientras tanto,
+              disfrutaré cada segundo de este ciclo
+            </p>
+            <div class="img-placeholder">
+              <img src="./img/img20.jpeg" alt="" />
+            </div>
+            <div class="img-placeholder">
+              <img src="./img/img21.jpeg" alt="" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="gallery-section">
+      <h2 data-aos="fade-up">Momentos Inolvidables</h2>
+      <div class="masonry-grid">
+        <div class="gallery-item" data-aos="zoom-in" data-aos-delay="100">
+          <div class="img-placeholder gallery-img">
+            <img src="./img/img22.jpeg" alt="" />
+          </div>
+          <div class="overlay"><span>Primera vez que fuí a tu casa</span></div>
+        </div>
+        <div class="gallery-item" data-aos="zoom-in" data-aos-delay="200">
+          <div class="img-placeholder gallery-img">
+            <img src="./img/img23.jpeg" alt="" />
+          </div>
+          <div class="overlay"><span>Cuando conociste a mi madre</span></div>
+        </div>
+        <div class="gallery-item" data-aos="zoom-in" data-aos-delay="300">
+          <div class="img-placeholder gallery-img">
+            <img src="./img/img24.jpeg" alt="" />
+          </div>
+          <div class="overlay"><span>Cuando fuimos de picnic</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="reasons" class="reasons-section">
+      <h2 data-aos="fade-up">Cosas que amo de ti</h2>
+      <ul class="reasons-list">
+        <li data-aos="fade-up" data-aos-delay="100">
+          <i class="fas fa-heart"></i> Tu sonrisota que ilumina todo mi mundo
+        </li>
+        <li data-aos="fade-up" data-aos-delay="200">
+          <i class="fas fa-heart"></i> Cómo me haces sentir tan amado y especial
+          cada día
+        </li>
+        <li data-aos="fade-up" data-aos-delay="300">
+          <i class="fas fa-heart"></i> Tu forma de ser, tan única y especial
+        </li>
+        <li data-aos="fade-up" data-aos-delay="400">
+          <i class="fas fa-heart"></i> La paz que siento cuando te abrazo y te
+          beso
+        </li>
+      </ul>
+    </section>
+
+    <section id="letter" class="letter-section">
+      <div class="glass-card letter-card" data-aos="fade-up">
+        <p id="typewriter-text"></p>
+        <span class="cursor-blink">|</span>
+      </div>
+    </section>
+
+    <section id="surprise" class="surprise-section">
+      <h2 data-aos="fade-up">Tengo algo más que decirte, chan chan chan...</h2>
+      <br />
+      <button
+        id="surprise-btn"
+        class="btn-primary btn-surprise"
+        data-aos="zoom-in"
+      >
+        que miedo wa
+      </button>
+      <div id="hidden-message" class="hidden-message">
+        <h3>¡Te amo con todo mi ser mi hermosa Kassandra! ❤️</h3>
+        <p>Eres mi presente y mi futuro. Quiero que siempre estemos juntos</p>
+      </div>
+    </section>
+
+    <section id="final" class="final-section">
+      <div class="final-content" data-aos="zoom-in">
+        <h2>Si estos <span id="final-days-text">300</span> días fueron así…</h2>
+        <p>Vale la pena esforzarnos para tener toda una vida juntos.</p>
+        <button
+          onclick="window.scrollTo({ top: 0, behavior: 'smooth' })"
+          class="btn-outline"
+        >
+          Por si quieres volver tururu
+        </button>
+      </div>
+    </section>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
